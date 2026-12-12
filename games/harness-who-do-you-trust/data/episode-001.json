@@ -18,7 +18,7 @@
   "advisors": {
     "boy":    {"name": "BOY",     "verb": "FIND",        "strength": "Breadth and speed",         "weakness": "Weak verification",            "icon": "assets/characters/boy.svg"},
     "tooth":  {"name": "TOOTH",   "verb": "VERIFY",      "strength": "Source and timestamp checks", "weakness": "Can delay action",           "icon": "assets/characters/tooth.svg"},
-    "darth":  {"name": "DARTH",   "verb": "ATTACK",      "strength": "Adversarial thinking",      "weakness": "Overweights catastrophe",      "icon": "assets/characters/darth.svg"},
+    "darth":  {"name": "LUKE",   "verb": "ATTACK",      "strength": "Adversarial thinking",      "weakness": "Overweights catastrophe",      "icon": "assets/characters/darth.svg"},
     "donsol": {"name": "DON SOL", "verb": "ORCHESTRATE", "strength": "Synthesis and staging",     "weakness": "Only as good as the inputs",   "icon": "assets/characters/donsol.svg"}
   },
   "advisorOrder": ["boy", "tooth", "darth", "donsol"],
@@ -124,7 +124,7 @@
       {
         "id": "donsol_staged",
         "when": {"hybridUnlocked": true},
-        "text": "Boy found the drift, Tooth turned it into a timeline, and Darth told us what we can't afford. We don't have to choose between killing it and trusting it. Pull the uplink at the switch, keep it powered, snapshot memory, then decide. Keep the options open."
+        "text": "Boy found the drift, Tooth turned it into a timeline, and Luke told us what we can't afford. We don't have to choose between killing it and trusting it. Pull the uplink at the switch, keep it powered, snapshot memory, then decide. Keep the options open."
       },
       {
         "id": "donsol_thin",
