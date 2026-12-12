@@ -34,4 +34,19 @@
 @media(prefers-reduced-motion:reduce){
  .librarian-stage video,.librarian-stage-copy button{display:none}
  .librarian-stage{background:url('/studio-entrance-preview-v4-1/assets/librarian-seated-close-v2.jpg') center/contain no-repeat #070607}
+}/* Homepage polish 2026-12-12: pick-a-door block + mobile hero order */
+.start-here{margin:1.5rem 0 2rem}
+.doors{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.door{display:flex;flex-direction:column;gap:8px;border:1px solid #725a55;border-radius:18px;background:linear-gradient(145deg,rgba(61,43,52,.55),rgba(21,16,24,.9));padding:20px}
+.door small{color:#e7bb79;font-size:.7rem;font-weight:900;letter-spacing:.14em}
+.door h3{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:1.6rem}
+.door p{margin:0;color:#d6cbc8}
+@media(max-width:850px){
+ .librarian-stage{order:0}
+ .doors{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+ .librarian-stage{aspect-ratio:4/3}
+ .librarian-stage-shade{background:linear-gradient(180deg,transparent 30%,rgba(5,3,5,.97) 100%)}
+ .librarian-stage-copy span{display:block;font-size:.62rem;text-shadow:0 1px 6px #000}
 }
